@@ -1,0 +1,24 @@
+# Editor / IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Project local
+.claude/
+*.log
+*.tmp
+
+# Output / Build artifacts (placeholder, not used for now)
+dist/
+build/
+node_modules/
+
+# Backup
+*.bak
+*.backup
